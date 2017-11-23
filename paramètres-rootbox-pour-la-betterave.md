@@ -1,9 +1,11 @@
 Nous travaillons sur la betterave mais rootbox ne propose pas de paramètres pas défaut pour cette espèce (contrairement au maïs, etc). Nous devons par conséquent essayer de trouver ces paramètres par nous-mêmes. Certains sont définis dans la littérature botanique comme par exemple le diamètre des racines, etc. D'autres sont plus abstraits ou plus ciblés. Pour ceux-là, nous essayons de les trouver en les variant et en comparant les systèmes racinaires obtenus par rootbox avec un schéma du système racinaire de Beta vulgaris (trouvé sur un atlas racinaire en ligne de l'université de : http://images.wur.nl/cdm/singleitem/collection/coll13/id/123/rec/1).
 Dans le code, on a une fonction dicot.m qui nous renvoie vers un GUI (Graphical User Interface) nous permettant d'implémenter des paramètres personnalisés. A ce stade nous devons faire des tests sur les différents paramètres jusqu'à trouver un graphe ressemblant à la photo présentée plus haut. Nous avons préalablement fixé quelques paramètres afin de coller au mieux à la photo : 
+
 1 Lenght of basal zone = 15cm
 2 Lenght of apical zone = 15cm
 3 Lenght between laterals = 10cm
 4 Maximal number of laterals = 10.
+
 Tous ces paramètres on été fixé par observation de la photo. La plante est supposée être plantée à 10cm sous le sol. Concernant le taux d'élongation, que ce soit pour la tap root ou la racine latérale, nous avons choisi un taux de 3cm/jour. De plus, nous avons observé un angle d'insertion de 70° pour les racines latérales (voir photo), ces racines latérales ne portent de racines latérales elles-mêmes. Nous utilisons donc le mode RootWithoutLaterals où nous estimons une longueur maximale de racines latérale de 1m. Nous utiliserons enfin la fonction BasalRoot de Rootbox pour modéliser un tubercule "fictif" de la betterave. Ainsi, les racines latérales ne pousseront qu'à partir de 30cm. Pour terminer, une fonction nous permet de choisir à quelle période les racines basales apparaissent. Nous choisissons de les faire pousser après 90 jours. En effet, les racines basales ne pousseront qu'une fois le tubercule formé.
 
 Il suffit maintenant d'enregistrer le ficher sous un format ".m" et nous obtenons alors le code MATLAB avec l'ensemble de la paramétrisation.
