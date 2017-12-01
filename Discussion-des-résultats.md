@@ -1,6 +1,4 @@
-Via le code modifié de RootBox (get_density), nous pouvons générer 12 graphes simulant le profil racinaire des jeunes racines càd ayant poussé les 10  ou 15 derniers jours avant la fin de la simulation. Ces simulations sont lancées sous différents temps de simulation: 45, 60, 75, 90, 105, 120 [jours]. 
-
-(Graphes ![working-with-models-agro-team/documentation/Example_Densities_BeetRoor_Inf10_ElonNorm.pdf]
+Via le code modifié de RootBox (get_density), nous pouvons générer 12 graphes simulant le profil racinaire des jeunes racines càd ayant poussé les 10  ou 15 derniers jours avant la fin de la simulation. Ces simulations sont lancées sous différents temps de simulation: 45, 60, 75, 90, 105, 120 [jours]. (Graphes : Voir la section /documentation)
 
 Afin de pouvoir comparer les profils de racines nématode-tolérantes de celles n'ayant pas cette résistance, nous avons joué sur le paramètre d'élongation racinaire, que nous avons doublé chez les racines tolérantes suivant notre hypothèse de départ.
 
