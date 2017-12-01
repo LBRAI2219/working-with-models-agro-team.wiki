@@ -2,5 +2,5 @@ Via le code modifié de RootBox, nous pouvons générer 12 graphes simulant le p
 
 Afin de pouvoir comparer les profils de racines nématode-tolérantes de celles n'ayant pas cette résistance, nous avons joué sur le paramètre d'élongation racinaire, que nous avons doublé chez les racines tolérantes suivant notre hypothèse de départ.
 
-[working-with-models-agro-team/documentation/Example_Densities_BeetRoor_Inf10_ElonNorm.pdf]
+![]([working-with-models-agro-team/documentation/Example_Densities_BeetRoor_Inf10_ElonNorm.pdf])
 
